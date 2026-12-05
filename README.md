@@ -56,16 +56,8 @@ samtools faidx hg38.fa
 wget -c https://ftp.ensembl.org/pub/release-116/gtf/homo_sapiens/Homo_sapiens.GRCh38.116.gtf.gz
 ```
 
-### Célula 07 — Filtrar três genes de exemplo
+### Célula 07 — Filtrar três genes de exemplo (ignorar)
 
-Esta célula demonstra a seleção de CALR, JAK2 e TP53. A célula 9 substitui este GTF pela lista ampliada.
-
-```bash
-%%bash
-gzip -dc Homo_sapiens.GRCh38.116.gtf.gz |
-    awk -F '\t' '/^#/ || ($1 ~ /^(9|17|19)$/ && $9 ~ /gene_name "(CALR|JAK2|TP53)";/)' \
-    > ensembl116.genes.gtf
-```
 
 ### Célula 08 — Baixar a lista de genes de hematopoiese clonal
 

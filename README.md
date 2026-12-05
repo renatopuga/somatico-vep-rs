@@ -192,8 +192,8 @@ A alternativa exige que o arquivo exista; nem todos os VCFs anteriores incluem `
 
 ```bash
 %%bash
-bcftools view -h /content/WP017.vep.vcf | grep '^##INFO=<ID=CSQ,'
-bcftools query -l /content/WP017.vep.vcf
+bcftools view -h /content/liftOver_WP017_hg19ToHg38.vcf.gz.vep.vcf | grep '^##INFO=<ID=CSQ,'
+bcftools query -l /content/liftOver_WP017_hg19ToHg38.vcf.gz.vep.vcf
 ```
 
 O campo `CSQ` contém anotações separadas por vírgula, com campos internos separados por `|`. A ordem dos campos é definida no cabeçalho. O cache construído a partir do GTF não contém todos os dados do cache Ensembl completo; campos como HGNC_ID podem ficar vazios.

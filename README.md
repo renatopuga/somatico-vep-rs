@@ -187,28 +187,5 @@ sample="lmabrasil-hg38/liftOver_WP017_hg19ToHg38.vcf.gz"
 ls -lh "$sample.vep.vcf"
 ```
 
-### Célula 20 — Conferir os arquivos VCF
-
-```python
-!file lmabrasil-hg38/liftOver_WP017_hg19ToHg38.vcf.gz
-!bcftools view -h lmabrasil-hg38/liftOver_WP017_hg19ToHg38.vcf.gz.vep.vcf | grep "ID=CSQ"
-```
-
-## Resultado
-
-O arquivo anotado será gerado em:
-
-```text
-lmabrasil-hg38/liftOver_WP017_hg19ToHg38.vcf.gz.vep.vcf
-```
-
-O VCF contém anotações de consequências moleculares, HGVS e correspondências exatas com ClinVar, quando disponíveis.
-
-**Limitações:** o cache é restrito aos genes selecionados, não equivale ao cache completo do Ensembl e não inclui os metadados que dependem de core table dumps. Variantes em contigs não reconhecidos podem ser ignoradas. MANE e CIViC são apenas baixados nesta versão. Este tutorial é destinado ao ensino e à pesquisa, não à classificação clínica automatizada.
-
-## Referências
-
-- [VEP-rs](https://github.com/natera-open-source/vep-rs)
-- [Ensembl](https://www.ensembl.org/)
-- [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/)
+**Reference**
 - [LMA Brasil — dados de exemplo](https://github.com/renatopuga/lmabrasil-hg38)
